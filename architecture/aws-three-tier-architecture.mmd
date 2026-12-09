@@ -1,0 +1,24 @@
+flowchart TB
+    Internet((Internet)) --> IGW[Internet Gateway]
+    subgraph VPC["VPC 192.168.0.0/16 · eu-north-1"]
+      subgraph PUB["Public subnet · 192.168.1.0/24"]
+        B[Bastion Host]
+        W[Web Server]
+      end
+      NAT[NAT Gateway]
+      subgraph APP["Private application subnet · 192.168.2.0/24"]
+        A[App Server]
+      end
+      subgraph DB["Private DB subnets"]
+        DBA["DB subnet A · 192.168.3.0/24"]
+        DBB["DB subnet B · 192.168.4.0/24"]
+        RDS[(Amazon RDS · MariaDB)]
+        DBA --- RDS
+        DBB --- RDS
+      end
+      IGW --> PUB
+      B -->|SSH administration| A
+      PUB --> NAT
+      NAT --> A
+      A -->|TLS / database port| RDS
+    end
