@@ -93,7 +93,7 @@ Les captures suivantes illustrent les principales étapes de construction et de 
 
 ### 5. Tables de routage
 
-![Vue des tables de routage](screenshots/05-route-tables/05-route-tables.png)
+![Vue des tables de routage](screenshots/05-route-tables/05-route-table.png)
 
 **Table de routage publique**
 
@@ -113,7 +113,7 @@ Les captures suivantes illustrent les principales étapes de construction et de 
 
 ### 8. DB Subnet Group
 
-![DB Subnet Group](screenshots/08-rds-subnet-group/10-dbsubnetgroup.png)
+![DB Subnet Group](screenshots/08-rds-subnet-group/10-dbsunetgroup.png)
 
 ### 9. Instance Amazon RDS
 
