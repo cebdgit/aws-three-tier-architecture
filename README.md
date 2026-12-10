@@ -129,7 +129,6 @@ Les captures suivantes illustrent les principales étapes de construction et de 
 
 ![Connexion à la base de données](screenshots/10-connectivity-tests/13-database-connection.png)
 
-> Les noms de fichiers illustrés ci-dessus sont des noms de référence. Ils doivent correspondre exactement aux noms réels des captures présentes dans le dépôt GitHub.
 
 ## Compétences techniques pratiquées
 
@@ -170,8 +169,6 @@ Les ressources à surveiller en particulier sont :
 - Adresses IPv4 publiques : frais éventuels associés.
 
 Il est recommandé de consulter régulièrement le tableau de bord AWS Billing and Cost Management.
-
-Après la réalisation du laboratoire, arrêter ou supprimer les ressources qui ne sont plus nécessaires tout en conservant les captures d'écran et la documentation du projet.
 
 ## Sécurité
 
