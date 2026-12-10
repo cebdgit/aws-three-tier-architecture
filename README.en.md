@@ -73,21 +73,19 @@ Place the original lab screenshots in the matching folders:
 
 | # | Evidence | Folder |
 |---:|---|---|
-| 1 | Created VPC | `screenshots/01-vpc/` |
-| 2 | Created subnets | `screenshots/02-subnets/` |
-| 3 | Internet Gateway | `screenshots/03-internet-gateway/` |
-| 4 | NAT Gateway | `screenshots/04-nat-gateway/` |
-| 5 | Route tables overview | `screenshots/05-route-tables/` |
-| 6 | Public Route Table | `screenshots/05-route-tables/` |
-| 7 | Private Route Table | `screenshots/05-route-tables/` |
-| 8 | Security Groups | `screenshots/06-security-groups/` |
-| 9 | EC2 instances | `screenshots/07-ec2-instances/` |
-| 10 | DB subnet group | `screenshots/08-rds-subnet-group/` |
-| 11 | RDS instance | `screenshots/09-rds-instance/` |
-| 12 | Bastion connection and ping test | `screenshots/10-connectivity-tests/` |
-| 13 | Database connection | `screenshots/10-connectivity-tests/` |
-
-Before publishing, redact AWS account identifiers, personal public IP addresses, sensitive usernames, and any information you prefer to keep private. Never commit private keys, passwords, tokens, or `.pem` / `.ppk` files.
+| 1 | Created VPC | `screenshots/01-vpc-created.png/` |
+| 2 | Created subnets | `screenshots/02-subnets-created.png/` |
+| 3 | Internet Gateway | `screenshots/03-internet-gateway.png/` |
+| 4 | NAT Gateway | `screenshots/04-nat-gateway.png/` |
+| 5 | Route tables overview | `screenshots/05-route-tables.png/` |
+| 6 | Public Route Table | `screenshots/06public-route-table.png/` |
+| 7 | Private Route Table | `screenshots/07-private-route-table.png/` |
+| 8 | Security Groups | `screenshots/08-security-group.png/` |
+| 9 | EC2 instances | `screenshots/09-instance-overview.png/` |
+| 10 | DB subnet group | `screenshots/10-dbsubnet-group.png/` |
+| 11 | RDS instance | `screenshots/11-dbinstance.png/` |
+| 12 | Bastion connection and ping test | `screenshots/12-pingwebserver.png/` |
+| 13 | Database connection | `screenshots/13-database-connection.png/` |
 
 ## Skills practiced
 
@@ -111,7 +109,7 @@ Before publishing, redact AWS account identifiers, personal public IP addresses,
 
 ## Cost management and cleanup
 
-After testing, review active resources in `eu-north-1`. A NAT Gateway, allocated public IP address, running EC2 instances, and an RDS instance may incur charges. Stop or delete resources as appropriate while retaining project evidence.
+After testing, review active resources in `your-region`. A NAT Gateway, allocated public IP address, running EC2 instances, and an RDS instance may incur charges. Stop or delete resources as appropriate while retaining project evidence.
 
 ## Author
 
@@ -119,4 +117,3 @@ Personal AWS / Cloud learning project — **#learnByDoingOnAWS**.
 
 ---
 
-*This documentation reflects the lab configuration and tests performed. Update it if the final deployed infrastructure differs from the values described above.*
