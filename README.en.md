@@ -73,13 +73,17 @@ This diagram represents the logical architecture implemented during the lab. Ref
 
 The following screenshots document the main stages of the project.
 
+## Implementation evidence
+
+The following screenshots document the main stages of the AWS infrastructure deployment and validation.
+
 ### 1. VPC creation
 
 ![VPC creation](screenshots/01-vpc/01-vpc-created.png)
 
-### 2. Subnet configuration
+### 2. Subnet creation
 
-![Subnet configuration](screenshots/02-subnets/02-subnets-created.png)
+![Subnet creation](screenshots/02-subnets/02-subnets-created.png)
 
 ### 3. Internet Gateway
 
@@ -91,7 +95,7 @@ The following screenshots document the main stages of the project.
 
 ### 5. Route tables
 
-![Route tables overview](screenshots/05-route-tables/05-route-tables-overview.png)
+![Route tables overview](screenshots/05-route-tables/05-route-table.png)
 
 **Public route table**
 
@@ -103,30 +107,29 @@ The following screenshots document the main stages of the project.
 
 ### 6. Security Groups
 
-![Security Groups](screenshots/06-security-groups/08-security-groups.png)
+![Security Groups](screenshots/06-security-groups/08-security-group.png)
 
 ### 7. EC2 instances
 
-![EC2 instances](screenshots/07-ec2-instances/09-ec2-instances.png)
+![EC2 instances](screenshots/07-ec2-instances/09-instance-overview.png)
 
 ### 8. RDS DB Subnet Group
 
-![RDS DB Subnet Group](screenshots/08-rds-subnet-group/10-rds-subnet-group.png)
+![RDS DB Subnet Group](screenshots/08-rds-subnet-group/10-dbsunetgroup.png)
 
-### 9. RDS instance
+### 9. Amazon RDS instance
 
-![RDS instance](screenshots/09-rds-instance/11-rds-instance.png)
+![RDS instance](screenshots/09-rds-instance/11-dbinstance.png)
 
 ### 10. Connectivity and database tests
 
-**Bastion access and network connectivity test**
+**Bastion Host access and connectivity test**
 
-![Bastion and ping test](screenshots/10-connectivity-tests/12-bastion-ping-test.png)
+![Bastion connection and ping test](screenshots/10-connectivity-tests/12-pingwebserver.png)
 
 **Secure MariaDB connection**
 
 ![Database connection](screenshots/10-connectivity-tests/13-database-connection.png)
-
 > Note: The image filenames above are suggested names. Make sure they match the actual filenames in your repository, or update the Markdown paths accordingly.
 
 ## Skills practiced
