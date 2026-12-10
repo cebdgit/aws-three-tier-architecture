@@ -93,7 +93,7 @@ Les captures suivantes illustrent les principales étapes de construction et de 
 
 ### 5. Tables de routage
 
-![Vue des tables de routage](screenshots/05-route-tables/05-route-tables-overview.png)
+![Vue des tables de routage](screenshots/05-route-tables/05-route-tables.png)
 
 **Table de routage publique**
 
@@ -105,25 +105,25 @@ Les captures suivantes illustrent les principales étapes de construction et de 
 
 ### 6. Security Groups
 
-![Security Groups](screenshots/06-security-groups/08-security-groups.png)
+![Security Groups](screenshots/06-security-groups/08-security-group.png)
 
 ### 7. Instances EC2
 
-![Instances EC2](screenshots/07-ec2-instances/09-ec2-instances.png)
+![Instances EC2](screenshots/07-ec2-instances/09-instance-overview.png)
 
 ### 8. DB Subnet Group
 
-![DB Subnet Group](screenshots/08-rds-subnet-group/10-rds-subnet-group.png)
+![DB Subnet Group](screenshots/08-rds-subnet-group/10-dbsubnetgroup.png)
 
 ### 9. Instance Amazon RDS
 
-![Instance RDS](screenshots/09-rds-instance/11-rds-instance.png)
+![Instance RDS](screenshots/09-rds-instance/11-dbinstance.png)
 
 ### 10. Tests de connectivité et de base de données
 
 **Accès au Bastion Host et test de connectivité**
 
-![Connexion Bastion et ping](screenshots/10-connectivity-tests/12-bastion-ping-test.png)
+![Connexion Bastion et ping](screenshots/10-connectivity-tests/12-pingwebserver.png)
 
 **Connexion sécurisée à MariaDB**
 
