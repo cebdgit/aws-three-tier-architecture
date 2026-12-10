@@ -87,8 +87,6 @@ Les captures originales du laboratoire sont à placer dans les dossiers correspo
 | 12 | Connexion Bastion et test ping | `screenshots/10-connectivity-tests/` |
 | 13 | Connexion à la base de données | `screenshots/10-connectivity-tests/` |
 
-Avant publication, masquer les identifiants de compte AWS, adresses IP publiques personnelles, noms d'utilisateur sensibles, endpoints si tu préfères les garder privés, et toute information d'authentification. Ne jamais publier de clé privée, mot de passe, token ou fichier `.pem` / `.ppk`.
-
 ## Compétences pratiquées
 
 - Conception d'un réseau VPC et segmentation en sous-réseaux.
@@ -111,12 +109,10 @@ Avant publication, masquer les identifiants de compte AWS, adresses IP publiques
 
 ## Nettoyage et coûts
 
-Après les tests, vérifier les ressources actives dans la région `eu-north-1`. En particulier, une NAT Gateway, une adresse IP publique allouée, des instances EC2 en fonctionnement et une instance RDS peuvent générer des frais. Arrêter ou supprimer les ressources selon les besoins et conserver les preuves du laboratoire.
+Après les tests, vérifier les ressources actives dans la région `votre-region`. En particulier, une NAT Gateway, une adresse IP publique allouée, des instances EC2 en fonctionnement et une instance RDS peuvent générer des frais. Arrêter ou supprimer les ressources selon les besoins et conserver les preuves du laboratoire.
 
 ## Auteur
 
 Projet personnel d'apprentissage Cloud / AWS — **#learnByDoingOnAWS**.
 
 ---
-
-*Documentation basée sur la configuration et les tests réalisés pendant ce laboratoire. Adapter les détails si l'infrastructure finale diffère des paramètres décrits ci-dessus.*
