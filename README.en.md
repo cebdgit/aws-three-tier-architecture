@@ -130,7 +130,7 @@ The following screenshots document the main stages of the AWS infrastructure dep
 **Secure MariaDB connection**
 
 ![Database connection](screenshots/10-connectivity-tests/13-database-connection.png)
-> Note: The image filenames above are suggested names. Make sure they match the actual filenames in your repository, or update the Markdown paths accordingly.
+
 
 ## Skills practiced
 
@@ -172,8 +172,6 @@ In particular:
 - Public IPv4 addresses may incur additional charges.
 
 Always review the AWS Billing and Cost Management dashboard.
-
-After completing the lab, delete or stop resources that are no longer needed, while preserving screenshots and project documentation.
 
 ## Security considerations
 
